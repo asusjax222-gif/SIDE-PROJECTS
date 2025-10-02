@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Straw Hat Pirates</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url('./image/one-piece-skull-4k-er-2048x1536.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+            animation: pulse 5s infinite;
+            color: white;
+        }
+        @keyframes pulse {
+            0% { opacity: 0.8; }
+            50% { opacity: 1; }
+            100% { opacity: 0.8; }
+        }
+        header {
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 10px;
+            text-align: center;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: rgba(0, 0, 0, 0.5);
+            border-radius: 10px;
+        }
+        .member {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .member img {
+            width: 150px;
+            height: 200px;
+            border-radius: 10px;
+        }
+        #introduction img {
+            width: 300px;
+            height: 400px;
+            display: block;
+            margin: 0 auto;
+        }
+        #dialogue {
+            text-align: center;
+            font-size: 24px;
+            font-style: italic;
+        }
+        #video, #audio {
+            text-align: center;
+        }
+        iframe {
+            width: 560px;
+            height: 315px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Straw Hat Pirates</h1>
+        <nav>
+            <ul>
+                <li><a href="#introduction">Introduction</a></li>
+                <li><a href="#luffy">Luffy</a></li>
+                <li><a href="#zoro">Zoro</a></li>
+                <li><a href="#nami">Nami</a></li>
+                <li><a href="#sanji">Sanji</a></li>
+                <li><a href="#chopper">Chopper</a></li>
+                <li><a href="#robin">Robin</a></li>
+                <li><a href="#franky">Franky</a></li>
+                <li><a href="#brook">Brook</a></li>
+                <li><a href="#jimbei">Jimbei</a></li>
+                <li><a href="#dialogue">Dialogue</a></li>
+                <li><a href="#video">Video</a></li>
+            </ul>
+        </nav>
+           <h4><b>Done by jayesh </b></h4>
+    </header>
+        <section id="video">
+        <h2>Luffy Awaken Fight Video</h2>
+        <iframe src="./video/videoplayback.mp4"></iframe> 
+    </section>
+
+    <section id="introduction">
+        <h2>Introduction</h2>
+        <img src="image/d128c5104506915.5f645781f0a23.jpg" alt="Monkey D. Luffy">
+        <p>Welcome to the Straw Hat Pirates crew page!</p>
+    </section>
+
+    <section id="luffy" class="member">
+        <h2>Monkey D. Luffy</h2>
+        <img src="./image/OIP (4).webp" alt="Luffy">
+        <p>Bounty: 3,000,000,000 Berries</p>
+    </section>
+
+    <section id="zoro" class="member">
+        <h2>Roronoa Zoro</h2>
+        <img src="image/zoro.jpg" alt="Zoro">
+        <p>Bounty: 1,111,000,000 Berries</p>
+    </section>
+
+    <section id="nami" class="member">
+        <h2>Nami</h2>
+        <img src="image/nami.jpg" alt="Nami">
+        <p>Bounty: 366,000,000 Berries</p>
+    </section>
+
+    <section id="sanji" class="member">
+        <h2>Sanji</h2>
+        <img src="image/sanji.jpg" alt="Sanji">
+        <p>Bounty: 1,032,000,000 Berries</p>
+    </section>
+
+    <section id="chopper" class="member">
+        <h2>Tony Tony Chopper</h2>
+        <img src="image/chopper.jpg" alt="Chopper">
+        <p>Bounty: 100 Berries</p>
+    </section>
+
+    <section id="robin" class="member">
+        <h2>Nico Robin</h2>
+        <img src="image/robin.jpg" alt="Robin">
+        <p>Bounty: 930,000,000 Berries</p>
+    </section>
+
+    <section id="franky" class="member">
+        <h2>Franky</h2>
+        <img src="image/franky.jpg" alt="Franky">
+        <p>Bounty: 394,000,000 Berries</p>
+    </section>
+
+    <section id="brook" class="member">
+        <h2>Brook</h2>
+        <img src="image/brook.jpg" alt="Brook">
+        <p>Bounty: 383,000,000 Berries</p>
+    </section>
+
+    <section id="jimbei" class="member">
+        <h2>Jimbei</h2>
+        <img src="image/jimbe.jpg" alt="Jimbei">
+        <p>Bounty: 1,100,000,000 Berries</p>
+    </section>
+
+    <section id="dialogue">
+        <h2>Famous Dialogue</h2>
+        <p>"I'm gonna be the Pirate King!" - Monkey D. Luffy</p>
+    </section>
+
+
+    <section id="audio">
+        <audio loop autoplay>
+            <source src="./audio/onepiece-249212.mp3"> <type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </section>
+</body>
+</html>
+
+
